@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Mallance Bank</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+    <header>
+
+        <div class="UserName neon-text" style="--neon-color: #ffffff;" >
+            <img src="assets/icons8-usuário-50.png" alt="">Gustavo Alves</div>
+
+        <div class="BtnHeader">
+            <button><img src="assets/icons8-id-de-rosto-50.png" alt="Ia"></button>
+            <button><img src="assets/icons8-bate-papo-48.png" alt="Chat"></button>
+        </div>
+
+
+
+
+    </header>
+
+    <main>
+        <section id="pessoal" class="neon-text" style="--neon-color: #00D1FF; color: #00D1FF;" >Pessoal</section>
+        <section id="empresa" class="neon-text" style="--neon-color: #A855F7; color: #A855F7;">Empresa</section>
+        <section id="inicio" class="active neon-text" style="--neon-color: #ffffff;">Mallance Bank</section>
+        <section id="invest" class="neon-text" style="--neon-color: #FBBF24; color: #FBBF24;">Investimentos</section>
+        <section id="trade" class="neon-text" style="--neon-color: #10B981; color: #10B981;">Trading</section>
+    </main>
+
+    <nav>
+        <ul class="nav-menu" id="navMenu">
+            <div id="marker" class="indicator"></div>
+
+            <li class="nav-item" onclick="move(this, 'pessoal', '#00D1FF')">
+                <a href="#"><span class="icon"><i class="fa-solid fa-fingerprint"></i></span></a>
+            </li>
+            <li class="nav-item" onclick="move(this, 'empresa', '#A855F7')">
+                <a href="#"><span class="icon"><i class="fa-solid fa-building"></i></span></a>
+            </li>
+            <li class="nav-item" id="default-tab" onclick="move(this, 'inicio', '#ffffff')">
+                <a href="#"><span class="icon"><i class="fa-solid fa-house"></i></span></a>
+            </li>
+            <li class="nav-item" onclick="move(this, 'invest', '#FBBF24')">
+                <a href="#"><span class="icon"><i class="fa-solid fa-money-bill-transfer"></i></span></a>
+            </li>
+            <li class="nav-item" onclick="move(this, 'trade', '#10B981')">
+                <a href="#"><span class="icon"><i class="fa-solid fa-chart-line"></i></span></a>
+            </li>
+        </ul>
+    </nav>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
